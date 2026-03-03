@@ -1,0 +1,36 @@
+# Ejecutables (cuando compiles)
+task-api
+task-api.exe
+
+# Dependencias (carpeta de módulos)
+vendor/
+
+# Variables de entorno (¡NUNCA subir esto!)
+.env
+.env.local
+.env.production
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+tmp/
+
+# Base de datos (si usas SQLite, pero usaremos PostgreSQL)
+*.db
+*.sqlite
+*.sqlite3
+
+# Tests
+coverage.out
+*.test
